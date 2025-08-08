@@ -1,0 +1,32 @@
+[
+  {
+    "image": "placeholder.jpg",
+    "title": "Project One",
+    "client": "Client A",
+    "credits": ["Alice Smith", "Bob Johnson", "Charlie Lee"]
+  },
+  {
+    "image": "placeholder.jpg",
+    "title": "Project Two",
+    "client": "Client B",
+    "credits": ["Diana Ross", "Ethan Hunt"]
+  },
+  {
+    "image": "placeholder.jpg",
+    "title": "Project Three",
+    "client": "Client C",
+    "credits": ["Fiona Gallagher", "George Martin", "Hannah Wilson"]
+  },
+  {
+    "image": "placeholder.jpg",
+    "title": "Project Four",
+    "client": "Client D",
+    "credits": ["Irene Adler", "Jack Sparrow"]
+  },
+  {
+    "image": "placeholder.jpg",
+    "title": "Project Five",
+    "client": "Client E",
+    "credits": ["Karen Page", "Luke Cage", "Matt Murdock"]
+  }
+]
